@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/leadgen/__init__.py
+src/leadgen/client.py
+src/leadgen/config.py
+src/leadgen/filters.py
+src/leadgen/main.py
+src/leadgen/models.py
+src/leadgen/notifier.py
+src/leadgen/scoring.py
+src/leadgen/storage.py
+src/prozorro_leads.egg-info/PKG-INFO
+src/prozorro_leads.egg-info/SOURCES.txt
+src/prozorro_leads.egg-info/dependency_links.txt
+src/prozorro_leads.egg-info/requires.txt
+src/prozorro_leads.egg-info/top_level.txt
+tests/test_all.py

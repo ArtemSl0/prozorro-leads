@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "dateModified": "2026-12-15T16:06:03.400320+02:00",
+      "id": "de6acce53e3641c6bfe6a7c297d2e3cb"
+    },
+    {
+      "dateModified": "2026-12-15T16:06:03.202356+02:00",
+      "id": "e411212392314df1b05eb70e943ad460"
+    },
+    {
+      "dateModified": "2026-12-15T16:06:02.670127+02:00",
+      "id": "0d312130f3b441489c5751d9fc76fc3c"
+    },
+    {
+      "dateModified": "2026-12-15T16:06:02.311883+02:00",
+      "id": "cb6e80cab06f44ddbfb8f07646fc3087"
+    },
+    {
+      "dateModified": "2026-12-15T16:06:01.574877+02:00",
+      "id": "573ab0aeaf194387b67ea1b68427d290"
+    }
+  ],
+  "next_page": {
+    "offset": "1797343561.584.1.e76cf3bd3f4bf84e11ceba48f996e3d7",
+    "path": "/api/2.5/tenders?limit=5&descending=1&offset=1797343561.584.1.e76cf3bd3f4bf84e11ceba48f996e3d7",
+    "uri": "https://public-api.prozorro.gov.ua/api/2.5/tenders?limit=5&descending=1&offset=1797343561.584.1.e76cf3bd3f4bf84e11ceba48f996e3d7"
+  },
+  "prev_page": {
+    "offset": "1797343563.574.1.58845332ef1c800edc0814bc7e598395",
+    "path": "/api/2.5/tenders?limit=5&offset=1797343563.574.1.58845332ef1c800edc0814bc7e598395",
+    "uri": "https://public-api.prozorro.gov.ua/api/2.5/tenders?limit=5&offset=1797343563.574.1.58845332ef1c800edc0814bc7e598395"
+  }
+}
