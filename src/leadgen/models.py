@@ -38,6 +38,11 @@ class Tender:
         parts = (self.title, self.description, *self.item_descriptions)
         return " ".join(parts).lower()
 
+    @property
+    def focus_text(self) -> str:
+        """Назва й позиції (без довгого опису, де часто шаблонні фрази), нижній регістр."""
+        return " ".join((self.title, *self.item_descriptions)).lower()
+
     @classmethod
     def from_api(cls, data: dict[str, Any]) -> Tender:
         value = data.get("value") or {}
@@ -58,9 +63,11 @@ class Tender:
             buyer_name=entity.get("name", ""),
             buyer_edrpou=identifier.get("id", ""),
             cpv_codes=tuple(
-                item["classification"]["id"]
-                for item in items
-                if item.get("classification", {}).get("id")
+                dict.fromkeys(
+                    item["classification"]["id"]
+                    for item in items
+                    if item.get("classification", {}).get("id")
+                )
             ),
             item_descriptions=tuple(item.get("description", "") for item in items),
             tender_end=_parse_datetime(period.get("endDate")),
